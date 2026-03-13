@@ -42,6 +42,6 @@ setInterval(() => {
     // console.log(hafta);
     
     time.innerText = `${soat}:${minut}:${soniya}`
-    sana.innerText = `haftaning ${haftaKuni}-kuni -- ${kun}.${oy.toString().padStart(2,'0')}.${yil}`
+    sana.innerText = `${kun}.${oy.toString().padStart(2,'0')}.${yil}`
     
 }, 1000);
